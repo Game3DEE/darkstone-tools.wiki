@@ -4,4 +4,4 @@ To mod darkstone you will likely want to change some of its files. To do this, y
 
 Once you've found the file to modify, you copy it out, modify it, and create a new MTF file with only your modified files. Please make sure you keep the same directory structure as the file was in (e.g. when modifying WCLASS.TXT, which is located in DATA/PCLASS/WCLASS.TXT, make sure it ends up under the same path in the new MTF file. You can check this with the new "list" option in the mtf tool.
 
-
+the new mtf file should be called DSPxxxyyy.MTF, where xxxyyy is a number like 006, with an optional suffix, normally the name of the mod. Numbers 001 and 004 are in use by Darkstone, so I'd suggest to pick something higher. Darkstone reads these in alphabetical sequence, DSP*.MTF, and the last archive containing a specific file (like the WCLASS.TXT in the above example) will be the one used.
