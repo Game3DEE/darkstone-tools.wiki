@@ -9,3 +9,5 @@ the new mtf file should be called DSPxxxyyy.MTF, where xxxyyy is a number like 0
 ## Breaking news!
 
 If you unpack an MTF file in the Darkstone directory (where the Darkstone.exe is), and remove the MTF file itself, the game will use the unpacked files instead, saving you the repack step on every change! This should make it much easier to experiment with modding.
+
+The above section is still relevant if you want to distribute your changes to other users, that are not mod-savvy.
