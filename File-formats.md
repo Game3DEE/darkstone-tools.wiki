@@ -10,3 +10,7 @@ This is the 3D model format for all static meshes. It is used for all the "tiles
 ## CDF
 
 These are the "room" files. For inside dungeons, these are generally rooms, but for the places above ground, they are simply self-contained areas, like a lake, an island, a village, etc. The CDF format contains all tiles used in the room, all "traps" (the term used for any intractable content, like loot to pick up, but also containers, traps, and switches. Even the torches on the walls in the dungeons are traps. It also contains a grid to keep track of where you can walk, and where you cannot. Lastly, it also contains a list of "monsters", NPCs that do/can spawn.
+
+## SPT
+
+These are script files, defining the quests and their related objects. It specifies which "rooms" (See CDF above) are part of which quest, which items/npcs are there, etc, etc. See the Scripting section on this wiki for details.
